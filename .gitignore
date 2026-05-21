@@ -1,0 +1,22 @@
+# Kiro-generated docs
+ARCHITECTURE.md
+BEFORE_AFTER.md
+DOCUMENTATION_INDEX.md
+QUICK_REFERENCE.md
+REFACTORING_SUMMARY.md
+ROUTING_COMPARISON.md
+ROUTING_EXAMPLES.md
+ROUTING_SUMMARY.md
+SCALABLE_ROUTING.md
+VISUAL_GUIDE.md
+
+node_modules/
+.env
+.env.local
+.DS_Store
+*.log
+dump.rdb
+dist/
+build/
+.idea/
+.vscode/
